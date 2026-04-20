@@ -1,0 +1,16 @@
+
+.outer-card {
+    width: 700px;
+}
+
+.left-card {
+    background-color: blue;
+}
+
+.g-img {
+    width: 30px;
+}
+
+.signin-txt {
+    text-align: center;
+}
